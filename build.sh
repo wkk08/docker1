@@ -8,7 +8,7 @@ fi
 git tag $VER
 git push -u origin ${VER}
 
-docker build -t crpi-abkieacyw5lrxnsl.cn-hangzhou.personal.cr.aliyuncs.com/test-psweb//demo_fe:$VER .
+docker build -t crpi-abkieacyw5lrxnsl.cn-hangzhou.personal.cr.aliyuncs.com/test-psweb/demo_fe:$VER .
 docker push crpi-abkieacyw5lrxnsl.cn-hangzhou.personal.cr.aliyuncs.com/test-psweb/demo_fe:$VER
 echo crpi-abkieacyw5lrxnsl.cn-hangzhou.personal.cr.aliyuncs.com/test-psweb/demo_fe:$VER
 
